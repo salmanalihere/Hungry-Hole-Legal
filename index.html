@@ -3,83 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Hungry Hole.">
-  <title>Privacy Policy | Hungry Hole</title>
+  <meta name="theme-color" content="#17133d">
+  <meta name="description" content="Meet Hungry Hole — a colorful arcade puzzle game where a hungry black hole swirls through a playful city and gobbles up objects.">
+  <title>Hungry Hole — Gobble Up the City!</title>
   <style>
-    :root { color-scheme: light; --ink:#17202b; --muted:#596579; --accent:#6553d9; --paper:#f4f6fb; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
-    header { padding:52px 20px 38px; background:linear-gradient(135deg,#172b4d,#5546bd); color:#fff; }
-    .wrap { width:min(860px, calc(100% - 36px)); margin:0 auto; }
-    header p { margin:0 0 8px; opacity:.8; font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
-    h1 { margin:0; font-size:clamp(2rem,6vw,3.1rem); line-height:1.15; }
-    header .intro { max-width:650px; margin:16px 0 0; color:#e9e8ff; }
-    main { padding:30px 0 56px; }
-    article { background:#fff; border:1px solid #e5e8f0; border-radius:18px; padding:clamp(22px,5vw,42px); box-shadow:0 12px 36px rgba(24,35,60,.06); }
-    h2 { margin:30px 0 8px; font-size:1.2rem; line-height:1.35; }
-    h2:first-of-type { margin-top:26px; }
-    p { margin:8px 0 14px; }
-    ul { padding-left:1.3rem; }
-    li { margin:5px 0; }
-    .date { color:var(--muted); font-size:.92rem; }
-    a { color:var(--accent); overflow-wrap:anywhere; }
-    footer { padding:0 0 34px; text-align:center; color:var(--muted); font-size:.9rem; }
-    @media (max-width:520px) { header { padding:38px 0 30px; } article { border-radius:12px; } }
+    :root{--night:#17133d;--purple:#7048e8;--pink:#ff5fa2;--yellow:#ffd45c;--mint:#72edc2;--ink:#201b43;--paper:#f7f5ff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,-apple-system,sans-serif;line-height:1.6}
+    a{color:inherit}
+    .top{background:var(--night);color:#fff;position:relative;overflow:hidden}
+    .nav{width:min(1080px,calc(100% - 40px));margin:auto;display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:18px}
+    .brand{font-weight:1000;font-size:1.25rem;letter-spacing:-.04em;text-decoration:none}
+    .brand span{color:var(--yellow)}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap}
+    .navlinks a{color:#e9e5ff;text-decoration:none;font-weight:700;font-size:.92rem}
+    .hero{width:min(1080px,calc(100% - 40px));margin:auto;min-height:490px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:45px 0 75px;position:relative}
+    .eyebrow{display:inline-block;background:#332b70;color:var(--mint);padding:7px 13px;border-radius:99px;font-size:.8rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(3rem,8vw,5.7rem);line-height:.98;letter-spacing:-.07em;margin:20px 0}
+    h1 .hungry{color:#fff}h1 .hole{color:var(--yellow)}
+    .hero p{font-size:1.15rem;color:#ded9ff;max-width:520px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;background:var(--yellow);color:#241944;text-decoration:none;font-weight:1000;padding:14px 22px;border-radius:16px;box-shadow:0 6px 0 #c18e25}
+    .cta:hover{transform:translateY(-2px)}
+    .scene{min-height:310px;display:grid;place-items:center;position:relative}
+    .orbit{width:min(340px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#08051a 0 20%,#34208e 21% 27%,#a24dff 31%,#ff67b5 37%,#ffce69 41%,transparent 42%);filter:drop-shadow(0 0 28px #8e54ff);display:grid;place-items:center;position:relative;animation:float 4s ease-in-out infinite}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:7px solid #a68bff;border-left-color:transparent;border-right-color:#ff8bc6;border-radius:50%;width:115%;height:47%;transform:rotate(-24deg)}
+    .orbit:after{width:130%;height:30%;transform:rotate(27deg);border-width:4px;opacity:.75}
+    .core{font-size:5.5rem;filter:drop-shadow(0 0 14px #fff)}
+    .floaty{position:absolute;font-size:2.5rem;filter:drop-shadow(0 5px 3px #08051a66);animation:float 3s ease-in-out infinite}
+    .f1{top:5%;left:4%}.f2{right:2%;top:15%;animation-delay:.5s}.f3{bottom:7%;left:10%;animation-delay:1s}.f4{right:7%;bottom:4%;animation-delay:1.4s}
+    @keyframes float{50%{transform:translateY(-10px) rotate(4deg)}}
+    .wave{height:48px;background:var(--paper);border-radius:50% 50% 0 0;margin-top:-24px;position:relative}
+    .section{width:min(1000px,calc(100% - 40px));margin:0 auto;padding:54px 0}
+    .section h2{text-align:center;font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.05em}
+    .sub{text-align:center;color:#68617f;max-width:650px;margin:0 auto 30px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e9e4ff;border-radius:24px;padding:24px;box-shadow:0 10px 30px #30206b0d}
+    .emoji{font-size:2.4rem}
+    .card h3{margin:10px 0 6px;font-size:1.2rem}
+    .card p{margin:0;color:#69637d}
+    .how{background:#eeeaff;border-radius:28px;padding:34px;display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;align-items:center}
+    .how-art{font-size:6rem;text-align:center}
+    .how h2{text-align:left}
+    .how p{color:#625b7a}
+    .note{background:#fff7d9;border:1px solid #f5df91;padding:18px 20px;border-radius:18px;color:#55451a}
+    .footer{background:var(--night);color:#e8e3ff;padding:34px 20px}
+    .footer-inner{width:min(1000px,100%);margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+    .footer a{color:#fff;text-decoration:none;margin-left:16px;font-weight:700}
+    .small{font-size:.88rem;color:#bdb6e5}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding-top:35px}.hero p{margin-left:auto;margin-right:auto}.scene{min-height:280px}.cards{grid-template-columns:1fr}.how{grid-template-columns:1fr;text-align:center}.how h2{text-align:center}.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:14px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <p>Hungry Hole</p>
-      <h1>Privacy Policy</h1>
-      <div class="intro">This policy explains how information may be handled when you use the Hungry Hole mobile game.</div>
-    </div>
-  </header>
-  <main class="wrap">
-    <article>
-      <p class="date"><strong>Effective date:</strong> December 15, 2026</p>
-      <p>Hungry Hole (“we”, “our”, or “the app”) respects your privacy. This Privacy Policy describes information that may be processed when you play Hungry Hole, how it is used, and the choices available to you.</p>
-
-      <h2>1. Information we collect</h2>
-      <p>We do not ask you to create an account or provide your name, phone number, or postal address to play the game. The app may store game progress and settings locally on your device.</p>
-      <p>If advertising or analytics services are enabled in the version you use, those providers may process information such as:</p>
-      <ul>
-        <li>Advertising identifiers and app interaction or diagnostic data;</li>
-        <li>Device information, such as device model, operating system, language, and approximate network information;</li>
-        <li>Ad impressions, clicks, and related performance or fraud-prevention signals.</li>
-      </ul>
-      <p>The exact information processed depends on the third-party services and configuration included in the version of the app you install.</p>
-
-      <h2>2. Advertising</h2>
-      <p>Hungry Hole may display advertisements, including interstitial or rewarded ads, through Google AdMob. Google and its partners may use device identifiers and related data to deliver, measure, and improve ads, prevent fraud, and comply with legal requirements. Ad personalisation and consent choices may depend on your location and your device or Google settings.</p>
-      <p>For more information, review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">how Google uses information from apps that use its services</a>.</p>
-
-      <h2>3. How information is used</h2>
-      <p>Information processed by the app or its service providers may be used to operate the game, save progress, show and measure advertisements, maintain security, diagnose technical problems, and meet legal obligations.</p>
-
-      <h2>4. Data sharing</h2>
-      <p>We do not sell your personal information. Information may be processed by service providers that support app functionality, advertising, analytics, security, or legal compliance. Their handling of information is governed by their own privacy terms.</p>
-
-      <h2>5. Data retention and deletion</h2>
-      <p>Game progress stored locally remains on your device until you clear the app's data or uninstall the app. Information handled by third-party providers is retained according to their policies and settings. You can reset local game data by clearing the app's storage or uninstalling it. To make a privacy-related request, contact us using the details below.</p>
-
-      <h2>6. Children’s privacy</h2>
-      <p>Hungry Hole is not intended to knowingly collect personal information from children. If you believe a child has provided personal information to us, please contact us so that we can review the request. Advertising services may apply their own age-related restrictions and protections.</p>
-
-      <h2>7. Security</h2>
-      <p>We take reasonable steps to protect information handled by the app. However, no method of electronic storage or transmission is completely secure.</p>
-
-      <h2>8. Your choices</h2>
-      <p>You can stop all further collection by uninstalling the app. You may also be able to manage advertising personalisation or reset your advertising ID through your Android device settings. Depending on your location, you may have additional privacy rights under applicable law.</p>
-
-      <h2>9. Changes to this policy</h2>
-      <p>We may update this Privacy Policy when the app, its services, or applicable requirements change. The updated version will be published on this page with a revised effective date.</p>
-
-      <h2>10. Contact us</h2>
-      <p>For questions or privacy requests concerning Hungry Hole, contact the app developer through the contact details provided on the app’s Google Play listing.</p>
-      <p><em>Developer note: Replace this contact instruction with a monitored privacy-support email address before publishing, so users can directly reach you.</em></p>
-    </article>
+  <div class="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Hungry Hole home">🌀 HUNGRY<span>HOLE</span></a>
+      <div class="navlinks"><a href="#about">About the game</a><a href="#how-to-play">How to play</a><a href="#help">Help</a></div>
+    </nav>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">A colorful arcade adventure</span>
+        <h1><span class="hungry">Hungry</span><br><span class="hole">Hole!</span></h1>
+        <p>Ready, set, GOBBLE! Guide a hungry black hole through a playful city and swallow the objects in your path. How much can your hole eat?</p>
+        <a class="cta" href="#about">LET'S EXPLORE ↓</a>
+      </div>
+      <div class="scene" aria-label="Illustration of a swirling black hole pulling colorful city objects">
+        <span class="floaty f1" aria-hidden="true">🚕</span><span class="floaty f2" aria-hidden="true">🚧</span><span class="floaty f3" aria-hidden="true">🪴</span><span class="floaty f4" aria-hidden="true">📮</span>
+        <div class="orbit"><div class="core" aria-hidden="true">🕳️</div></div>
+      </div>
+    </section>
+  </div>
+  <div class="wave"></div>
+  <main>
+    <section class="section" id="about">
+      <h2>One tiny hole. A BIG appetite!</h2>
+      <p class="sub">Hungry Hole is a playful mobile game built around a simple, satisfying idea: become the hole that swallows the city!</p>
+      <div class="cards">
+        <article class="card"><div class="emoji" aria-hidden="true">🌆</div><h3>Explore the city</h3><p>Move through colorful city scenes filled with objects waiting to be gobbled up.</p></article>
+        <article class="card"><div class="emoji" aria-hidden="true">🌀</div><h3>Swallow more</h3><p>Send your hungry hole after the objects around you and watch the action unfold.</p></article>
+        <article class="card"><div class="emoji" aria-hidden="true">🏆</div><h3>Clear levels</h3><p>Play through levels, collect your in-game rewards, and see how far you can go.</p></article>
+      </div>
+    </section>
+    <section class="section" id="how-to-play">
+      <div class="how">
+        <div class="how-art" aria-hidden="true">🎮🕳️</div>
+        <div><h2>How to play</h2><p>Start a level, guide the black hole around the scene, and swallow the objects you find. Keep playing to complete the level and earn in-game coins. Follow the on-screen instructions in the game for the controls and level goals.</p></div>
+      </div>
+    </section>
+    <section class="section" id="help">
+      <h2>Good to know</h2>
+      <p class="sub">A few helpful details before you jump into the fun.</p>
+      <div class="cards">
+        <article class="card"><div class="emoji" aria-hidden="true">📱</div><h3>Made for mobile</h3><p>Hungry Hole is an Android mobile game. Check its Google Play listing for device compatibility and availability.</p></article>
+        <article class="card"><div class="emoji" aria-hidden="true">🎁</div><h3>Optional rewarded ads</h3><p>The game may offer rewarded ads. If you choose to watch one, the game may grant an extra in-game reward after the ad is completed.</p></article>
+        <article class="card"><div class="emoji" aria-hidden="true">🛡️</div><h3>Privacy matters</h3><p>The game may show ads through Google AdMob. Read our Privacy Policy to understand how app and advertising data may be handled.</p></article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="note"><strong>Parents and guardians:</strong> Please review the app's Google Play store listing, age rating, advertising details, and Privacy Policy before a child uses the game. The game may display third-party advertisements.</div>
+    </section>
   </main>
-  <footer class="wrap">© 2026 Hungry Hole. All rights reserved.</footer>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><strong>🌀 Hungry Hole</strong><div class="small">Gobble up the city. Have a hole lot of fun!</div></div>
+      <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      <div class="small">© 2026 Hungry Hole</div>
+    </div>
+  </footer>
 </body>
 </html>
